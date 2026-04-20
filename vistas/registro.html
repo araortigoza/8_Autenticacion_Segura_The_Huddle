@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Registro</title>
+</head>
+<body>
+    <!-- plantilla para registrarse en la pagina -->
+    <div class="container">
+        <h1>Registrarse</h1>
+        <label for="email">Correo electronico</label>
+        <input id="email" type="email" required>
+
+        <label for="contrasena">Contraseña</label>
+        <input id="contrasena" type="password" required>
+
+        <label for="confirmar-contrasena">Confirmar Contraseña</label>
+        <input id="confirmar-contrasena" type="password" required>
+
+        <button id="submit-btn" type="submit">Registrarse</button>
+
+        <p class="redirect-text">
+            ¿Ya tenes cuenta?
+            <a href="/index.html">Iniciá sesion!</a>
+        </p>
+    </div>
+
+    <script src="/js/registro.js"></script>
+</body>
+</html>

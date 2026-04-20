@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Iniciar Sesion</title>
+</head>
+<body>
+    <!-- plantilla para acceder a la pagina y elegir el tipo de autenticacion -->
+    <div class="container">
+        <h1>Iniciar Sesion</h1>
+        <label for="email">Correo electronico</label>
+        <input id="email" type="email" required>
+
+        <label for="contrasena">Contraseña</label>
+        <input id="contrasena" type="password" required>
+
+        <label for="tipo-sesion">Tipo de Sesion</label>
+        <select id="tipo-sesion">
+            <option value="cookie">Sesion con Cookie</option>
+            <option value="jwt">JWT</option>
+        </select>
+
+        <button id="submit-btn" type="submit">Iniciar Sesion</button>
+
+        <p class="redirect-text">
+            ¿No tenes cuenta?
+            <a href="/registro.html">Registrate!</a>
+        </p>
+    </div>
+
+    <script src="/js/iniciar-sesion.js"></script>
+</body>
+</html>

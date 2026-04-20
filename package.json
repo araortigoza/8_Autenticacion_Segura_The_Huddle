@@ -1,0 +1,30 @@
+{
+  "name": "passport-auth",
+  "version": "1.0.0",
+  "description": "sessions and tokens",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/araortigoza/8_Autenticacion_Segura_The_Huddle.git"
+  },
+  "author": "Ara <araortigoza@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/araortigoza/8_Autenticacion_Segura_The_Huddle/issues"
+  },
+  "homepage": "https://github.com/araortigoza/8_Autenticacion_Segura_The_Huddle#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "csrf": "^3.1.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "sqlite3": "^5.1.7"
+  }
+}

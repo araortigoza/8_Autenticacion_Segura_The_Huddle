@@ -1,0 +1,76 @@
+#users-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+    background-color: #fffdf8;
+}
+
+#users-table thead {
+    background-color: #c8a96e;
+    color: #ffffff;
+}
+
+#users-table th,
+#users-table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+#users-table th {
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+#users-table tbody tr {
+    border-bottom: 1px solid #d9c9a8;
+    transition: background-color 0.2s ease;
+}
+
+#users-table tbody tr:hover {
+    background-color: #f5f0e8;
+}
+
+#users-table tbody tr:nth-child(even) {
+    background-color: #faf7f2;
+}
+
+#users-table button {
+    padding: 6px 10px;
+    font-size: 13px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#users-table button:first-child {
+    background-color: #c8a96e;
+    color: white;
+    margin-right: 6px;
+}
+
+#users-table button:last-child {
+    background-color: #b08a50;
+    color: white;
+}
+
+#users-table button:hover {
+    opacity: 0.85;
+}
+
+#logout-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #c8a96e;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#logout-btn:hover {
+    background-color: #b08a50;
+}
